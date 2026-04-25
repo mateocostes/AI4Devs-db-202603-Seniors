@@ -1,0 +1,12 @@
+{
+  "enabledMcpjsonServers": ["dbhub"],
+  "permissions": {
+    "allow": [
+      "Write(backend/prisma/**)",
+      "Edit(backend/prisma/**)",
+      "Bash(npx prisma *)",
+      "Bash(cd backend && npx prisma *)",
+      "Bash(pwd)"
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+[[sources]]
+id = "default"
+dsn = "postgresql://LTIdbUser:D1ymf8wyQEGthFR1E9xhCq@127.0.0.1:5432/LTIdb"
+
+[[tools]]
+name = "execute_sql"
+source = "default"
+readonly = true

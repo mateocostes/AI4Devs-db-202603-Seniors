@@ -26,3 +26,6 @@ yarn-error.log*
 .vscode
 
 # .env
+
+# .claude local settings
+.claude/settings.local.json
